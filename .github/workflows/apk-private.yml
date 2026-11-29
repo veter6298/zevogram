@@ -42,7 +42,15 @@ jobs:
           sed -i 's/^org.gradle.parallel=.*/org.gradle.parallel=false/' gradle.properties
 
       - name: Build APK
-        run: ./gradlew :TMessagesProj_App:assembleAfatDebug --no-daemon --max-workers=2 --stacktrace
+        run: |
+          for attempt in 1 2 3; do
+            echo "Build attempt $attempt"
+            if ./gradlew :TMessagesProj_App:assembleAfatDebug --no-daemon --max-workers=2 --stacktrace; then
+              exit 0
+            fi
+            if [ "$attempt" -lt 3 ]; then sleep 60; fi
+          done
+          exit 1
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
