@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "534856004613",
+    "project_id": "zevogram-50e06",
+    "storage_bucket": "zevogram-50e06.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:534856004613:android:b5039954f3565d317a586c",
+        "android_client_info": {
+          "package_name": "org.telegram.messenger"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBGj8hcrSeG7j6waTX7i5LSXEK-RSwDIgQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
